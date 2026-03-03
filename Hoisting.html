@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoisting</title>
+</head>
+<body>
+    
+
+
+    <script>
+        /*
+         In Hoisting,  
+         before executing the code it will place all declaration and func() in top 
+         while placing the variables declaration  on top
+         it will define 'var' type variable as Undefined if not assigned any value and 
+         other types like 'let'& 'const'  it won't add any value to it    
+         
+         Interpreter reads code for two times  
+        */
+
+        /* console.log(a);
+        let a=10; */
+
+       /* console.log(b);
+        const b=10; */
+
+        console.log(name);
+        var name; 
+
+
+        // In Function Declaration 
+        f2();
+        function f2()
+        {
+            console.log("This is f2");
+        }
+
+        //Function Assigning
+        //fun();
+        fun();
+        let fun=function f3()
+        {
+            console.log("This is f3");
+        }
+        
+        
+    </script>
+</body>
+</html>

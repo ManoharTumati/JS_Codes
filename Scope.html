@@ -8,15 +8,32 @@
 <body>
 
     <script>
-        let a=144; // This is global scoped
-
-        function f1()
+        let a=144; // This is global declaration
+        const PI=3.14; // Both 'let' & 'const' are block scoped
+        var z=10; // 'var' is function scoped, it can be accessed every where once declared 
+        if (true)
         { 
-            let b=12; // this 'b' is block scoped 
+            var temp="hii"; //Accessed even outside
+            var temp2=120;  //Accessed even outside
+            let b=12; // this 'b' is block scoped. So, not accessible
             console.log(b);
         }
-        console.log(b);
-        f1();
+        
+       console.log(z);
+       console.log(temp2);
+       console.log(temp);
+       //console.log(b); //Uncaught ReferenceError: b is not defined
+
+       function fun()
+        { 
+            var str="hii"; //This is variable inside function 
+            var total=120;  // can't be accessed out side the fun()
+            let c=21;      // this fun() can be called that's it 
+            console.log(c); 
+        }
+        fun();
+        console.log(total);// Uncaught ReferenceError: b is not defined
+
 
     </script>
     

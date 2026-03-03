@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays 2</title>
+</head>
+<body>
+    <script>
+        let arr=[3,4,5,6,"Mano"];
+        arr.push("Joseph");// adds at the end of array
+        console.log(arr);
+        
+        arr.unshift("Paul"); // adds at the front of array
+        console.log(arr);
+
+        let n = arr.pop();// deletes end element in array
+        console.log(n); // pop() returns the deleted element
+        console.log(arr);
+
+        let m =arr.shift(); // deletes first element in array
+        console.log(m); // shift() returns the deleted element
+        console.log(arr);
+        
+        arr.splice(2,2, "hi","hoo","hurrey",45); // from 2nd index it delets 2nd indexed and 3 indexed and adds specified elements from 2nd index
+        console.log(arr);
+
+         arr.splice(    2,                               1,                                              627,268,256  ); // from 2nd index it delets 2nd indexed and 3 indexed and adds specified elements from 2nd index
+                // start index from where to insert, deleting N no of elements from mentioned index and add 'n' no of elements as required 
+         console.log(arr);
+
+         let d= arr.slice(2,4); // it return elements from start index to end 'index-1' th indexed element 
+          // slice won't modify  original array
+         console.log(d);
+         console.log(arr);
+       
+    </script>
+</body>
+</html>

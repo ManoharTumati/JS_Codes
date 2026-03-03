@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array 1</title>
+</head>
+<body>
+    
+
+    <script>
+
+        var arr=[1,2,3,"Mano", null,8,4];
+        console.log(arr);
+
+        console.log("Array length : ",arr.length);// array length
+
+        console.log(arr[0],arr[4]);
+
+        for(let i=0; i<arr.length;i++)
+        {
+            console.log(arr[i]);
+        }
+
+        // forEach doesn,t return anything.So, we use map (map also used for arraysonly  and it returns new array )
+        /*
+        let g=arr.forEach(function(i){  // call back function
+            if(i%2==0)
+            {
+             return i;  // prints even elements 
+            }
+        });*/
+        arr.forEach(function(i){  // call back function
+            if(i%2==0)
+            {
+             console.log(i);  // prints even elements 
+            }
+        });
+
+       /* forEach is used on arrays only but not applied on String types 
+       var name="Manohar";
+        name.forEach(function(i){
+            console.log(i);
+        }); */
+
+        var name="Manohar Tumati Cse department";
+        console.log(name);
+        for(let i of name)
+        { // i ="M","a","n",....
+            console.log(i); // individual characters will be printed in separate line
+        }
+
+        var arr1=[13,21,34,"Mano",8,null,4];
+
+        let n= arr1.map(function(s){
+            return s+10;
+        });
+        // n is new Array returned by map
+        console.log(n);
+
+    </script>
+</body>
+</html>
